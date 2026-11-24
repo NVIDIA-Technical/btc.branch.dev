@@ -146,3 +146,8 @@ Linux:
 Windows (MinGW):   make -f makefile.mingw
 Windows (MSVC):    nmake -f makefile.vc
 Mac OS X:          make -f makefile.osx
+
+
+$anon
+--------
+when everyone sleeps, $anon wakes up
